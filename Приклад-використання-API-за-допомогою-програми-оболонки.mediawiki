@@ -1,0 +1,9 @@
+import requests
+
+
+connection = requests.get("https://spoonacular-recipe-food-nutrition-v1.p.rapidapi.com/recipes/findByIngredients?number=5&ranking=1&ingredients=chicken%2Cflour%2Capple",
+  headers={
+    "X-RapidAPI-Key": "your API key"
+  }
+)
+data = connection.json()
