@@ -28,19 +28,49 @@
 
 *Структура інформації, яка буде витягуватись наступна: {id страви: …; назва страви: …; картинка: …}
 
-<nowiki> {6 items
-<nowiki> "id":641803
-<nowiki> "title":"Easy & Delish! ~ Apple Crumble"
-<nowiki> "image":"https://spoonacular.com/recipeImages/Easy---Delish--Apple-Crumble-641803.jpg"
-<nowiki> "usedIngredientCount":3
-<nowiki> }
+ <nowiki>[1:{6 items
+ <nowiki>"id":641803
+ <nowiki>"title":"Easy & Delish! ~ Apple Crumble"
+ <nowiki>"image":"https://spoonacular.com/recipeImages/Easy---Delish--Apple-Crumble-641803.jpg"
+ <nowiki>"usedIngredientCount":3
+ <nowiki>}]
 
 
 *Далі на основі отриманих даних буде відсилатися запит на отримання інформації про кожну страву.
 
 *Використовуватимесь те ж API, проте get запит ітиме на іншу адресу. Будова файлу який буде використовуватись  наступна: {id->{час приготування, рецепт, інгредієнти->{id інградієнта, назва, кількість, величина виміру}}.
 
+ <nowiki>[3 items
+ <nowiki>0:{32 items
+ <nowiki>"vegetarian":false
+ <nowiki>"extendedIngredients":[...]13 items
+ <nowiki>"id":456
+ <nowiki>"title": "Spiced-Up Linguine with Clams."
+ <nowiki>"readyInMinutes":23
+ <nowiki>"image":"https://spoonacular.com/recipeImages/spiced-up-linguine-with-clams-456.jpg"
+ <nowiki>"instructions": "1. Cook the pasta according to package directions, omitting salt and fat. Drain.2. Heat oil in a  
+ <nowiki>large saucepan over medium heat. Add thyme, red pepper, anchovies, and garlic; cook 2 minutes. Stir in wine and 
+ <nowiki>clam juice. Add clams; cover and cook 4 minutes or until shells open. Remove from heat; discard any unopened clam  
+ <nowiki>shells.Add cooked pasta, butter, and remaining ingredients to pan; toss well."
+ <nowiki>}]
+
 *Далі відсилатиметься get запит на кожен продукт до Tesco Labs API, у відповідь отримуватиметься json файл структура даних, які використовуватиме програма наступна: {назва продутку->{ціна товару, одиниця вимірювання, ціна/од.вимірювання}}
+ <nowiki>"products": {
+ <nowiki>        "input_query": "tomato",
+ <nowiki>        "totals": {
+ <nowiki>          "all": 82,
+ <nowiki>          "new": 1,
+ <nowiki>          "offer": 24
+ <nowiki>        },
+ <nowiki>        "results": [{
+ <nowiki>          "image": "http://img.tesco.com/Groceries/pi/122/0000003246122/IDShot_90x90.jpg",
+ <nowiki>          "superDepartment": "Fresh Food",
+ <nowiki>          "ContentsMeasureType": "G",
+ <nowiki>          "name": "Tesco Salad Tomatoes 6 Pack",
+ <nowiki>          "AverageSellingUnitWeight": 0.501,
+ <nowiki>          "ContentsQuantity": 360,
+ <nowiki>         "price": 0.59,
+ <nowiki>         "unitprice": 1.64
 
 
 
