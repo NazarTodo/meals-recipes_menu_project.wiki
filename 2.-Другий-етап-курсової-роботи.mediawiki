@@ -27,15 +27,14 @@
 *Спершу за допомогою spoonacular API визначатимуться страви та їхні id . 
 
 *Структура інформації, яка буде витягуватись наступна: {id страви: …; назва страви: …; картинка: …}
-<nowiki> 
-<nowiki> 
-<nowiki> 
-<nowiki> 
-<nowiki> 
-<nowiki> 
-<nowiki> 
-<nowiki> 
-<nowiki> 
+
+<nowiki> {6 items
+<nowiki> "id":641803
+<nowiki> "title":"Easy & Delish! ~ Apple Crumble"
+<nowiki> "image":"https://spoonacular.com/recipeImages/Easy---Delish--Apple-Crumble-641803.jpg"
+<nowiki> "usedIngredientCount":3
+<nowiki> }
+
 
 *Далі на основі отриманих даних буде відсилатися запит на отримання інформації про кожну страву.
 
