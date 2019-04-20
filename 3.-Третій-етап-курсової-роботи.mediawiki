@@ -17,9 +17,9 @@
 
 Діаграму класу для реалізації структури даних:
 
-[[File:Node.png|thumb|]]
+[[https://upload.wikimedia.org/wikipedia/commons/6/6f/Node.png]]
 
 
 Діаграму класу для реалізації абстрактного типу даних:
 
-[[File:LinkedList.png|thumb|]]
+[[https://upload.wikimedia.org/wikipedia/commons/e/e0/LinkedList.png]]
