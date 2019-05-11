@@ -23,4 +23,4 @@
 
 Діаграму класу для реалізації абстрактного типу даних:
 
-[[https://commons.wikimedia.org/wiki/File:Menu_ADT.jpg]]
+[[https://upload.wikimedia.org/wikipedia/commons/b/ba/Menu_ADT.jpg]]
