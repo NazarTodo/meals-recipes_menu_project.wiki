@@ -19,7 +19,8 @@
 
 [[https://upload.wikimedia.org/wikipedia/commons/6/6f/Node.png]]
 
+[[https://upload.wikimedia.org/wikipedia/commons/e/e0/LinkedList.png]]
 
 Діаграму класу для реалізації абстрактного типу даних:
 
-[[https://upload.wikimedia.org/wikipedia/commons/e/e0/LinkedList.png]]
+[[https://commons.wikimedia.org/wiki/File:Menu_ADT.jpg]]
